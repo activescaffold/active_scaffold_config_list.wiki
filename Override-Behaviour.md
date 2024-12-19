@@ -22,6 +22,10 @@ In the controller, there are few methods which can be overrided to change how th
 
 It's the value for `controller_id` argument (the first argument) passed to the method defined in `config_list.save_to_user`, when data is saved to DB. It defaults to active_scaffold_session_storage_key, but can be changed to use a different key value.
 
+## config_list_controller_name
+
+It's the value for `controller_name` argument (the second argument) passed to the method defined in `config_list.save_to_user`, when data is saved to DB. It defaults to controller_name, but can be changed to use a different key value.
+
 ## custom_config_list_session_storage
 
 Define it to return a hash to save the config list when data is not saved to the DB, when `config_list.save_to_user` is not set. It may be a hash from the session, or whatever other method. It defaults to save in the session, using `active_scaffold_session_storage`.
